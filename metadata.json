@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Студия выразительной английской озвучки для видео с авто-режиссурой интонации, раскадровкой фраз, экспортом WAV и SRT и подключением к ChatGPT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
